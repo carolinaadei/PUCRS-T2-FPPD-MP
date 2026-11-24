@@ -1,0 +1,23 @@
+#!/bin/bash
+#SBATCH -J hello
+#SBATCH -N 2
+#SBATCH --ntasks-per-node=2
+#SBATCH -t 00:05:00
+#SBATCH -o %x.%j.out
+
+# Exemplo 01-hello do lad-go-mpi em 2 nós (saída obrigatória da entrega).
+# Antes, no frontend: clonar o lad-go-mpi, rodar "source setup.sh" e "make" lá dentro.
+# Submeter a partir da raiz do projeto com:
+#   sbatch jobs/hello.job
+# Se o lad-go-mpi não estiver em ~/lad-go-mpi:
+#   LAD=/caminho/do/lad-go-mpi sbatch jobs/hello.job
+
+LAD=${LAD:-$HOME/lad-go-mpi}
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+
+mpirun -np 4 "$LAD/bin/01-hello"
+
+echo "Fim:    $(date)"

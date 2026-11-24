@@ -1,0 +1,9 @@
+# Binários (compilar no cluster)
+sequencial/sequencial
+paralelo/paralelo
+*.exe
+
+# Referência temporária do teste de correção
+ref.txt
+
+__pycache__/

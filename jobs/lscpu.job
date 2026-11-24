@@ -1,0 +1,32 @@
+#!/bin/bash
+#SBATCH -J lscpu
+#SBATCH -N 1
+#SBATCH --exclusive
+#SBATCH -t 00:05:00
+#SBATCH -o %x.%j.out
+
+# Hardware de um nó de computação (saída obrigatória da entrega).
+# Rodar dentro de um job, não no frontend. Submeter com:
+#   sbatch jobs/lscpu.job
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nó:     $(hostname)"
+
+echo
+echo "== lscpu"
+lscpu
+
+# Uma linha por CPU lógica, com o núcleo físico e o socket de cada uma: mostra
+# quais CPUs lógicas são irmãs de Hyper-Threading (ajuda a ler o --report-bindings).
+echo
+echo "== lscpu -e"
+lscpu -e
+
+# Cada processo guarda uma cópia de B (200 MB com N = 5000): 1x32 precisa de ~6,4 GB.
+echo
+echo "== free -h"
+free -h
+
+echo
+echo "Fim:    $(date)"
