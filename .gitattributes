@@ -1,0 +1,5 @@
+# LF em todos os arquivos de texto, inclusive em checkouts no Windows:
+# o sbatch recusa scripts com quebras de linha do DOS (CRLF).
+* text=auto eol=lf
+*.png binary
+*.pdf binary

@@ -1,0 +1,30 @@
+#!/bin/bash
+#SBATCH -J mm-1x8
+#SBATCH -N 1
+#SBATCH --ntasks-per-node=8
+#SBATCH --exclusive
+#SBATCH -t 01:00:00
+#SBATCH -o %x.%j.out
+
+# Configuração 1x8: 1 nó(s) x 8 processos por nó = 8 processos.
+# Gerado por ferramentas/gera_jobs.sh (bcast=linear).
+# Compilar antes, no frontend (cd paralelo && go build -o paralelo .), e submeter
+# a partir da raiz do projeto com:
+#   sbatch jobs/mm-1x8.job
+
+if [ ! -x ./paralelo/paralelo ]; then
+  echo "erro: ./paralelo/paralelo não encontrado; compile e submeta a partir da raiz do projeto" >&2
+  exit 1
+fi
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+echo "Config: 1x8"
+
+for r in $(seq 1 10); do
+  echo "== Repetição $r"
+  mpirun -np 8 --map-by ppr:8:node --bind-to core --report-bindings ./paralelo/paralelo -bcast linear
+done
+
+echo "Fim:    $(date)"
