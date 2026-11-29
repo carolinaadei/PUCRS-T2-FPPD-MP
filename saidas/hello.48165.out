@@ -1,0 +1,8 @@
+Início: Sat Nov 28 23:53:21 -03 2026
+Job:    48165
+Nós:    atlantica[10-11]
+host=atlantica10 pid=746740 rank=1 size=4
+host=atlantica10 pid=746739 rank=0 size=4
+host=atlantica11 pid=663074 rank=2 size=4
+host=atlantica11 pid=663075 rank=3 size=4
+Fim:    Sat Nov 28 23:53:22 -03 2026

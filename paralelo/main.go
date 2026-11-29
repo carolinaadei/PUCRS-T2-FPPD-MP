@@ -140,7 +140,7 @@ func main() {
 		world.Send(Cloc, 0, tagC)
 	}
 	t4 := mpi.WTime()
-	// Fim da janela medida. Daqui para baixo nada entra no tempo total.
+	// Fim da janela medida de tempo total.
 
 	// Tempos de cada processo: distribuição (inclui a espera pela geração no
 	// rank 0), cálculo, coleta e número de linhas.
@@ -190,8 +190,8 @@ func geraMatrizes(n int) (A, B []float64) {
 }
 
 // multiplica calcula C = A × B para um bloco de linhas de A.
-// A e C têm o mesmo número de linhas (len(A)/n); B é a matriz n×n inteira.
-//
+// A e C têm o mesmo número de linhas (len(A)/n), B é a matriz n×n inteira.
+
 // Os laços estão na ordem i-k-j: o laço interno percorre uma linha de B e
 // uma linha de C, posições contíguas na memória, o que aproveita a cache.
 func multiplica(A, B, C []float64, n int) {
@@ -212,7 +212,6 @@ func multiplica(A, B, C []float64, n int) {
 }
 
 // verifica imprime os quatro cantos de C e a soma de todos os elementos.
-// A saída deve ser idêntica nas versões sequencial e paralela.
 func verifica(C []float64, n int) {
 	fmt.Println("Verificação:")
 	fmt.Printf("  C[0][0]     = %.15f\n", C[0])

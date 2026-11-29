@@ -1,0 +1,295 @@
+Início: Sun Nov 29 00:44:04 -03 2026
+Job:    48184
+Nós:    atlantica[06-07]
+Config: 2x4
+== Repetição 1
+[atlantica06:1534502] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica06:1534502] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica06:1534502] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica06:1534502] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica07:1046138] MCW rank 4 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica07:1046138] MCW rank 5 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica07:1046138] MCW rank 6 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica07:1046138] MCW rank 7 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+Paralelo: N=5000, processos=8, bcast=linear, host rank 0=atlantica06
+Tempo de geração:       0.695 s
+Tempo de distribuição:  19.521 s
+Tempo de cálculo (r0):  48.302 s
+Tempo de coleta:        4.114 s
+Tempo total:            72.632 s
+PROC rank=0 host=atlantica06 linhas=625 distribuicao=19.521 calculo=48.302 coleta=4.114
+PROC rank=1 host=atlantica06 linhas=625 distribuicao=2.943 calculo=56.637 coleta=8.979
+PROC rank=2 host=atlantica06 linhas=625 distribuicao=3.087 calculo=56.724 coleta=8.771
+PROC rank=3 host=atlantica06 linhas=625 distribuicao=3.294 calculo=56.601 coleta=8.711
+PROC rank=4 host=atlantica07 linhas=625 distribuicao=7.585 calculo=50.835 coleta=10.270
+PROC rank=5 host=atlantica07 linhas=625 distribuicao=11.817 calculo=54.399 coleta=2.572
+PROC rank=6 host=atlantica07 linhas=625 distribuicao=16.080 calculo=54.378 coleta=0.078
+PROC rank=7 host=atlantica07 linhas=625 distribuicao=20.295 calculo=52.212 coleta=0.112
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+[atlantica06:1534549] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica06:1534549] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica06:1534549] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica06:1534549] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica07:1046187] MCW rank 4 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica07:1046187] MCW rank 5 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica07:1046187] MCW rank 6 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica07:1046187] MCW rank 7 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+Paralelo: N=5000, processos=8, bcast=linear, host rank 0=atlantica06
+Tempo de geração:       0.688 s
+Tempo de distribuição:  19.558 s
+Tempo de cálculo (r0):  48.201 s
+Tempo de coleta:        4.200 s
+Tempo total:            72.647 s
+PROC rank=0 host=atlantica06 linhas=625 distribuicao=19.558 calculo=48.201 coleta=4.200
+PROC rank=1 host=atlantica06 linhas=625 distribuicao=2.949 calculo=56.196 coleta=9.344
+PROC rank=2 host=atlantica06 linhas=625 distribuicao=3.096 calculo=56.639 coleta=8.775
+PROC rank=3 host=atlantica06 linhas=625 distribuicao=3.303 calculo=56.538 coleta=8.693
+PROC rank=4 host=atlantica07 linhas=625 distribuicao=7.586 calculo=51.466 coleta=9.567
+PROC rank=5 host=atlantica07 linhas=625 distribuicao=11.836 calculo=54.408 coleta=2.474
+PROC rank=6 host=atlantica07 linhas=625 distribuicao=16.079 calculo=54.282 coleta=0.081
+PROC rank=7 host=atlantica07 linhas=625 distribuicao=20.305 calculo=52.248 coleta=0.081
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+[atlantica06:1534592] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica06:1534592] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica06:1534592] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica06:1534592] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica07:1046232] MCW rank 4 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica07:1046232] MCW rank 5 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica07:1046232] MCW rank 6 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica07:1046232] MCW rank 7 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+Paralelo: N=5000, processos=8, bcast=linear, host rank 0=atlantica06
+Tempo de geração:       0.689 s
+Tempo de distribuição:  19.522 s
+Tempo de cálculo (r0):  48.270 s
+Tempo de coleta:        4.321 s
+Tempo total:            72.802 s
+PROC rank=0 host=atlantica06 linhas=625 distribuicao=19.522 calculo=48.270 coleta=4.321
+PROC rank=1 host=atlantica06 linhas=625 distribuicao=2.934 calculo=56.263 coleta=9.324
+PROC rank=2 host=atlantica06 linhas=625 distribuicao=3.078 calculo=56.769 coleta=8.696
+PROC rank=3 host=atlantica06 linhas=625 distribuicao=3.282 calculo=56.549 coleta=8.735
+PROC rank=4 host=atlantica07 linhas=625 distribuicao=7.561 calculo=51.436 coleta=9.657
+PROC rank=5 host=atlantica07 linhas=625 distribuicao=11.814 calculo=54.513 coleta=2.425
+PROC rank=6 host=atlantica07 linhas=625 distribuicao=16.067 calculo=54.506 coleta=0.079
+PROC rank=7 host=atlantica07 linhas=625 distribuicao=20.283 calculo=52.424 coleta=0.083
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+[atlantica06:1534633] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica06:1534633] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica06:1534633] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica06:1534633] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica07:1046276] MCW rank 4 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica07:1046276] MCW rank 5 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica07:1046276] MCW rank 6 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica07:1046276] MCW rank 7 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+Paralelo: N=5000, processos=8, bcast=linear, host rank 0=atlantica06
+Tempo de geração:       0.692 s
+Tempo de distribuição:  19.552 s
+Tempo de cálculo (r0):  48.237 s
+Tempo de coleta:        4.102 s
+Tempo total:            72.583 s
+PROC rank=0 host=atlantica06 linhas=625 distribuicao=19.552 calculo=48.237 coleta=4.102
+PROC rank=1 host=atlantica06 linhas=625 distribuicao=2.951 calculo=56.313 coleta=9.258
+PROC rank=2 host=atlantica06 linhas=625 distribuicao=3.094 calculo=56.610 coleta=8.838
+PROC rank=3 host=atlantica06 linhas=625 distribuicao=3.298 calculo=56.608 coleta=8.657
+PROC rank=4 host=atlantica07 linhas=625 distribuicao=7.575 calculo=50.711 coleta=10.362
+PROC rank=5 host=atlantica07 linhas=625 distribuicao=11.843 calculo=54.724 coleta=2.182
+PROC rank=6 host=atlantica07 linhas=625 distribuicao=16.075 calculo=54.320 coleta=0.084
+PROC rank=7 host=atlantica07 linhas=625 distribuicao=20.300 calculo=52.186 coleta=0.079
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+[atlantica06:1534679] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica06:1534679] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica06:1534679] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica06:1534679] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica07:1046323] MCW rank 4 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica07:1046323] MCW rank 5 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica07:1046323] MCW rank 6 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica07:1046323] MCW rank 7 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+Paralelo: N=5000, processos=8, bcast=linear, host rank 0=atlantica06
+Tempo de geração:       0.693 s
+Tempo de distribuição:  19.548 s
+Tempo de cálculo (r0):  48.165 s
+Tempo de coleta:        4.404 s
+Tempo total:            72.810 s
+PROC rank=0 host=atlantica06 linhas=625 distribuicao=19.548 calculo=48.165 coleta=4.404
+PROC rank=1 host=atlantica06 linhas=625 distribuicao=2.951 calculo=56.224 coleta=9.271
+PROC rank=2 host=atlantica06 linhas=625 distribuicao=3.095 calculo=56.899 coleta=8.473
+PROC rank=3 host=atlantica06 linhas=625 distribuicao=3.299 calculo=56.149 coleta=9.042
+PROC rank=4 host=atlantica07 linhas=625 distribuicao=7.572 calculo=51.312 coleta=9.694
+PROC rank=5 host=atlantica07 linhas=625 distribuicao=11.826 calculo=54.628 coleta=2.218
+PROC rank=6 host=atlantica07 linhas=625 distribuicao=16.084 calculo=54.551 coleta=0.078
+PROC rank=7 host=atlantica07 linhas=625 distribuicao=20.301 calculo=52.416 coleta=0.080
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+[atlantica06:1534722] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica06:1534722] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica06:1534722] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica06:1534722] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica07:1046369] MCW rank 4 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica07:1046369] MCW rank 5 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica07:1046369] MCW rank 6 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica07:1046369] MCW rank 7 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+Paralelo: N=5000, processos=8, bcast=linear, host rank 0=atlantica06
+Tempo de geração:       0.687 s
+Tempo de distribuição:  19.530 s
+Tempo de cálculo (r0):  48.281 s
+Tempo de coleta:        4.328 s
+Tempo total:            72.825 s
+PROC rank=0 host=atlantica06 linhas=625 distribuicao=19.530 calculo=48.281 coleta=4.328
+PROC rank=1 host=atlantica06 linhas=625 distribuicao=2.932 calculo=56.404 coleta=9.203
+PROC rank=2 host=atlantica06 linhas=625 distribuicao=3.081 calculo=56.693 coleta=8.786
+PROC rank=3 host=atlantica06 linhas=625 distribuicao=3.287 calculo=56.603 coleta=8.693
+PROC rank=4 host=atlantica07 linhas=625 distribuicao=7.569 calculo=51.243 coleta=9.860
+PROC rank=5 host=atlantica07 linhas=625 distribuicao=11.825 calculo=54.851 coleta=2.097
+PROC rank=6 host=atlantica07 linhas=625 distribuicao=16.067 calculo=54.483 coleta=0.079
+PROC rank=7 host=atlantica07 linhas=625 distribuicao=20.289 calculo=52.442 coleta=0.079
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+[atlantica06:1534765] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica06:1534765] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica06:1534765] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica06:1534765] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica07:1046412] MCW rank 4 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica07:1046412] MCW rank 5 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica07:1046412] MCW rank 6 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica07:1046412] MCW rank 7 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+Paralelo: N=5000, processos=8, bcast=linear, host rank 0=atlantica06
+Tempo de geração:       0.693 s
+Tempo de distribuição:  19.531 s
+Tempo de cálculo (r0):  48.205 s
+Tempo de coleta:        4.286 s
+Tempo total:            72.715 s
+PROC rank=0 host=atlantica06 linhas=625 distribuicao=19.531 calculo=48.205 coleta=4.286
+PROC rank=1 host=atlantica06 linhas=625 distribuicao=2.928 calculo=56.040 coleta=9.503
+PROC rank=2 host=atlantica06 linhas=625 distribuicao=3.076 calculo=56.493 coleta=8.922
+PROC rank=3 host=atlantica06 linhas=625 distribuicao=3.281 calculo=56.607 coleta=8.627
+PROC rank=4 host=atlantica07 linhas=625 distribuicao=7.570 calculo=50.814 coleta=10.217
+PROC rank=5 host=atlantica07 linhas=625 distribuicao=11.811 calculo=54.969 coleta=1.920
+PROC rank=6 host=atlantica07 linhas=625 distribuicao=16.070 calculo=54.278 coleta=0.082
+PROC rank=7 host=atlantica07 linhas=625 distribuicao=20.282 calculo=52.337 coleta=0.082
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+[atlantica06:1534808] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica06:1534808] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica06:1534808] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica06:1534808] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica07:1046457] MCW rank 4 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica07:1046457] MCW rank 5 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica07:1046457] MCW rank 6 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica07:1046457] MCW rank 7 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+Paralelo: N=5000, processos=8, bcast=linear, host rank 0=atlantica06
+Tempo de geração:       0.693 s
+Tempo de distribuição:  19.548 s
+Tempo de cálculo (r0):  48.245 s
+Tempo de coleta:        4.162 s
+Tempo total:            72.648 s
+PROC rank=0 host=atlantica06 linhas=625 distribuicao=19.548 calculo=48.245 coleta=4.162
+PROC rank=1 host=atlantica06 linhas=625 distribuicao=2.950 calculo=56.522 coleta=9.055
+PROC rank=2 host=atlantica06 linhas=625 distribuicao=3.093 calculo=56.531 coleta=8.923
+PROC rank=3 host=atlantica06 linhas=625 distribuicao=3.297 calculo=56.614 coleta=8.658
+PROC rank=4 host=atlantica07 linhas=625 distribuicao=7.584 calculo=51.133 coleta=9.942
+PROC rank=5 host=atlantica07 linhas=625 distribuicao=11.833 calculo=54.658 coleta=2.265
+PROC rank=6 host=atlantica07 linhas=625 distribuicao=16.080 calculo=54.263 coleta=0.077
+PROC rank=7 host=atlantica07 linhas=625 distribuicao=20.299 calculo=52.256 coleta=0.082
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+[atlantica06:1534850] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica06:1534850] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica06:1534850] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica06:1534850] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica07:1046501] MCW rank 4 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica07:1046501] MCW rank 5 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica07:1046501] MCW rank 6 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica07:1046501] MCW rank 7 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+Paralelo: N=5000, processos=8, bcast=linear, host rank 0=atlantica06
+Tempo de geração:       0.692 s
+Tempo de distribuição:  19.551 s
+Tempo de cálculo (r0):  48.134 s
+Tempo de coleta:        4.448 s
+Tempo total:            72.825 s
+PROC rank=0 host=atlantica06 linhas=625 distribuicao=19.551 calculo=48.134 coleta=4.448
+PROC rank=1 host=atlantica06 linhas=625 distribuicao=2.946 calculo=55.919 coleta=9.553
+PROC rank=2 host=atlantica06 linhas=625 distribuicao=3.094 calculo=56.930 coleta=8.414
+PROC rank=3 host=atlantica06 linhas=625 distribuicao=3.302 calculo=56.190 coleta=8.971
+PROC rank=4 host=atlantica07 linhas=625 distribuicao=7.584 calculo=50.749 coleta=10.219
+PROC rank=5 host=atlantica07 linhas=625 distribuicao=11.834 calculo=54.972 coleta=1.845
+PROC rank=6 host=atlantica07 linhas=625 distribuicao=16.081 calculo=54.439 coleta=0.076
+PROC rank=7 host=atlantica07 linhas=625 distribuicao=20.304 calculo=52.428 coleta=0.082
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+[atlantica06:1534900] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica06:1534900] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica06:1534900] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica06:1534900] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica07:1046550] MCW rank 4 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica07:1046550] MCW rank 5 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica07:1046550] MCW rank 6 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica07:1046550] MCW rank 7 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+Paralelo: N=5000, processos=8, bcast=linear, host rank 0=atlantica06
+Tempo de geração:       0.691 s
+Tempo de distribuição:  19.554 s
+Tempo de cálculo (r0):  48.244 s
+Tempo de coleta:        4.335 s
+Tempo total:            72.825 s
+PROC rank=0 host=atlantica06 linhas=625 distribuicao=19.554 calculo=48.244 coleta=4.335
+PROC rank=1 host=atlantica06 linhas=625 distribuicao=2.953 calculo=56.763 coleta=8.813
+PROC rank=2 host=atlantica06 linhas=625 distribuicao=3.097 calculo=56.769 coleta=8.684
+PROC rank=3 host=atlantica06 linhas=625 distribuicao=3.304 calculo=56.238 coleta=9.031
+PROC rank=4 host=atlantica07 linhas=625 distribuicao=7.602 calculo=51.256 coleta=9.798
+PROC rank=5 host=atlantica07 linhas=625 distribuicao=11.846 calculo=54.949 coleta=1.964
+PROC rank=6 host=atlantica07 linhas=625 distribuicao=16.088 calculo=54.490 coleta=0.082
+PROC rank=7 host=atlantica07 linhas=625 distribuicao=20.305 calculo=52.425 coleta=0.081
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Sun Nov 29 00:56:15 -03 2026

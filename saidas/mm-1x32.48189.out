@@ -1,0 +1,775 @@
+Início: Sun Nov 29 00:58:50 -03 2026
+Job:    48189
+Nós:    atlantica16
+Config: 1x32
+== Repetição 1
+[atlantica16:595485] MCW rank 29 is not bound (or bound to all available processors)
+[atlantica16:595364] MCW rank 8 is not bound (or bound to all available processors)
+[atlantica16:595376] MCW rank 22 is not bound (or bound to all available processors)
+[atlantica16:595503] MCW rank 27 is not bound (or bound to all available processors)
+[atlantica16:595372] MCW rank 18 is not bound (or bound to all available processors)
+[atlantica16:595374] MCW rank 16 is not bound (or bound to all available processors)
+[atlantica16:595370] MCW rank 15 is not bound (or bound to all available processors)
+[atlantica16:595386] MCW rank 23 is not bound (or bound to all available processors)
+[atlantica16:595363] MCW rank 10 is not bound (or bound to all available processors)
+[atlantica16:595352] MCW rank 0 is not bound (or bound to all available processors)
+[atlantica16:595353] MCW rank 1 is not bound (or bound to all available processors)
+[atlantica16:595371] MCW rank 21 is not bound (or bound to all available processors)
+[atlantica16:595491] MCW rank 24 is not bound (or bound to all available processors)
+[atlantica16:595369] MCW rank 12 is not bound (or bound to all available processors)
+[atlantica16:595425] MCW rank 20 is not bound (or bound to all available processors)
+[atlantica16:595357] MCW rank 5 is not bound (or bound to all available processors)
+[atlantica16:595505] MCW rank 28 is not bound (or bound to all available processors)
+[atlantica16:595520] MCW rank 31 is not bound (or bound to all available processors)
+[atlantica16:595395] MCW rank 26 is not bound (or bound to all available processors)
+[atlantica16:595375] MCW rank 19 is not bound (or bound to all available processors)
+[atlantica16:595359] MCW rank 4 is not bound (or bound to all available processors)
+[atlantica16:595362] MCW rank 9 is not bound (or bound to all available processors)
+[atlantica16:595361] MCW rank 7 is not bound (or bound to all available processors)
+[atlantica16:595355] MCW rank 3 is not bound (or bound to all available processors)
+[atlantica16:595360] MCW rank 6 is not bound (or bound to all available processors)
+[atlantica16:595476] MCW rank 30 is not bound (or bound to all available processors)
+[atlantica16:595367] MCW rank 14 is not bound (or bound to all available processors)
+[atlantica16:595377] MCW rank 25 is not bound (or bound to all available processors)
+[atlantica16:595365] MCW rank 13 is not bound (or bound to all available processors)
+[atlantica16:595368] MCW rank 17 is not bound (or bound to all available processors)
+[atlantica16:595366] MCW rank 11 is not bound (or bound to all available processors)
+[atlantica16:595354] MCW rank 2 is not bound (or bound to all available processors)
+Paralelo: N=5000, processos=32, bcast=linear, host rank 0=atlantica16
+Tempo de geração:       0.983 s
+Tempo de distribuição:  29.299 s
+Tempo de cálculo (r0):  40.138 s
+Tempo de coleta:        2.088 s
+Tempo total:            72.508 s
+PROC rank=0 host=atlantica16 linhas=157 distribuicao=29.299 calculo=40.138 coleta=2.088
+PROC rank=1 host=atlantica16 linhas=157 distribuicao=1.357 calculo=46.450 coleta=22.641
+PROC rank=2 host=atlantica16 linhas=157 distribuicao=1.861 calculo=43.304 coleta=25.296
+PROC rank=3 host=atlantica16 linhas=157 distribuicao=2.166 calculo=32.576 coleta=35.731
+PROC rank=4 host=atlantica16 linhas=157 distribuicao=2.629 calculo=48.595 coleta=19.269
+PROC rank=5 host=atlantica16 linhas=157 distribuicao=2.869 calculo=35.607 coleta=32.015
+PROC rank=6 host=atlantica16 linhas=157 distribuicao=3.078 calculo=35.332 coleta=32.069
+PROC rank=7 host=atlantica16 linhas=157 distribuicao=3.742 calculo=54.890 coleta=11.892
+PROC rank=8 host=atlantica16 linhas=156 distribuicao=4.808 calculo=55.382 coleta=10.354
+PROC rank=9 host=atlantica16 linhas=156 distribuicao=5.545 calculo=48.010 coleta=16.997
+PROC rank=10 host=atlantica16 linhas=156 distribuicao=6.439 calculo=59.462 coleta=4.645
+PROC rank=11 host=atlantica16 linhas=156 distribuicao=6.991 calculo=50.297 coleta=13.296
+PROC rank=12 host=atlantica16 linhas=156 distribuicao=7.613 calculo=55.188 coleta=7.814
+PROC rank=13 host=atlantica16 linhas=156 distribuicao=8.072 calculo=61.184 coleta=1.363
+PROC rank=14 host=atlantica16 linhas=156 distribuicao=8.406 calculo=55.450 coleta=6.763
+PROC rank=15 host=atlantica16 linhas=156 distribuicao=9.170 calculo=56.618 coleta=4.877
+PROC rank=16 host=atlantica16 linhas=156 distribuicao=9.816 calculo=47.627 coleta=13.230
+PROC rank=17 host=atlantica16 linhas=156 distribuicao=10.361 calculo=44.040 coleta=16.278
+PROC rank=18 host=atlantica16 linhas=156 distribuicao=11.419 calculo=56.777 coleta=2.495
+PROC rank=19 host=atlantica16 linhas=156 distribuicao=12.573 calculo=47.347 coleta=10.785
+PROC rank=20 host=atlantica16 linhas=156 distribuicao=14.655 calculo=50.675 coleta=5.386
+PROC rank=21 host=atlantica16 linhas=156 distribuicao=15.975 calculo=55.088 coleta=0.015
+PROC rank=22 host=atlantica16 linhas=156 distribuicao=17.217 calculo=48.134 coleta=5.705
+PROC rank=23 host=atlantica16 linhas=156 distribuicao=18.451 calculo=51.281 coleta=1.370
+PROC rank=24 host=atlantica16 linhas=156 distribuicao=19.586 calculo=50.192 coleta=1.333
+PROC rank=25 host=atlantica16 linhas=156 distribuicao=20.672 calculo=45.700 coleta=4.745
+PROC rank=26 host=atlantica16 linhas=156 distribuicao=22.066 calculo=49.765 coleta=0.013
+PROC rank=27 host=atlantica16 linhas=156 distribuicao=23.575 calculo=46.084 coleta=2.191
+PROC rank=28 host=atlantica16 linhas=156 distribuicao=25.394 calculo=47.088 coleta=0.012
+PROC rank=29 host=atlantica16 linhas=156 distribuicao=27.109 calculo=43.646 coleta=1.745
+PROC rank=30 host=atlantica16 linhas=156 distribuicao=28.875 calculo=43.357 coleta=0.244
+PROC rank=31 host=atlantica16 linhas=156 distribuicao=30.288 calculo=40.029 coleta=2.191
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+[atlantica16:595700] MCW rank 3 is not bound (or bound to all available processors)
+[atlantica16:595704] MCW rank 7 is not bound (or bound to all available processors)
+[atlantica16:595705] MCW rank 8 is not bound (or bound to all available processors)
+[atlantica16:595801] MCW rank 24 is not bound (or bound to all available processors)
+[atlantica16:595706] MCW rank 10 is not bound (or bound to all available processors)
+[atlantica16:595785] MCW rank 18 is not bound (or bound to all available processors)
+[atlantica16:595807] MCW rank 22 is not bound (or bound to all available processors)
+[atlantica16:595699] MCW rank 2 is not bound (or bound to all available processors)
+[atlantica16:595846] MCW rank 23 is not bound (or bound to all available processors)
+[atlantica16:595702] MCW rank 6 is not bound (or bound to all available processors)
+[atlantica16:595788] MCW rank 21 is not bound (or bound to all available processors)
+[atlantica16:595723] MCW rank 12 is not bound (or bound to all available processors)
+[atlantica16:595855] MCW rank 27 is not bound (or bound to all available processors)
+[atlantica16:595698] MCW rank 1 is not bound (or bound to all available processors)
+[atlantica16:595731] MCW rank 14 is not bound (or bound to all available processors)
+[atlantica16:595860] MCW rank 31 is not bound (or bound to all available processors)
+[atlantica16:595836] MCW rank 28 is not bound (or bound to all available processors)
+[atlantica16:595697] MCW rank 0 is not bound (or bound to all available processors)
+[atlantica16:595783] MCW rank 20 is not bound (or bound to all available processors)
+[atlantica16:595827] MCW rank 29 is not bound (or bound to all available processors)
+[atlantica16:595707] MCW rank 9 is not bound (or bound to all available processors)
+[atlantica16:595713] MCW rank 11 is not bound (or bound to all available processors)
+[atlantica16:595703] MCW rank 5 is not bound (or bound to all available processors)
+[atlantica16:595760] MCW rank 17 is not bound (or bound to all available processors)
+[atlantica16:595736] MCW rank 15 is not bound (or bound to all available processors)
+[atlantica16:595847] MCW rank 30 is not bound (or bound to all available processors)
+[atlantica16:595701] MCW rank 4 is not bound (or bound to all available processors)
+[atlantica16:595775] MCW rank 19 is not bound (or bound to all available processors)
+[atlantica16:595766] MCW rank 16 is not bound (or bound to all available processors)
+[atlantica16:595741] MCW rank 13 is not bound (or bound to all available processors)
+[atlantica16:595825] MCW rank 26 is not bound (or bound to all available processors)
+[atlantica16:595814] MCW rank 25 is not bound (or bound to all available processors)
+Paralelo: N=5000, processos=32, bcast=linear, host rank 0=atlantica16
+Tempo de geração:       1.087 s
+Tempo de distribuição:  29.134 s
+Tempo de cálculo (r0):  49.635 s
+Tempo de coleta:        0.297 s
+Tempo total:            80.153 s
+PROC rank=0 host=atlantica16 linhas=157 distribuicao=29.134 calculo=49.635 coleta=0.297
+PROC rank=1 host=atlantica16 linhas=157 distribuicao=1.653 calculo=41.710 coleta=36.487
+PROC rank=2 host=atlantica16 linhas=157 distribuicao=2.014 calculo=43.808 coleta=34.054
+PROC rank=3 host=atlantica16 linhas=157 distribuicao=2.358 calculo=31.594 coleta=45.942
+PROC rank=4 host=atlantica16 linhas=157 distribuicao=2.608 calculo=44.552 coleta=32.747
+PROC rank=5 host=atlantica16 linhas=157 distribuicao=3.420 calculo=50.729 coleta=25.771
+PROC rank=6 host=atlantica16 linhas=157 distribuicao=3.633 calculo=32.077 coleta=44.214
+PROC rank=7 host=atlantica16 linhas=157 distribuicao=4.296 calculo=48.360 coleta=27.281
+PROC rank=8 host=atlantica16 linhas=156 distribuicao=4.772 calculo=49.430 coleta=25.746
+PROC rank=9 host=atlantica16 linhas=156 distribuicao=5.606 calculo=50.114 coleta=24.240
+PROC rank=10 host=atlantica16 linhas=156 distribuicao=6.123 calculo=48.307 coleta=25.538
+PROC rank=11 host=atlantica16 linhas=156 distribuicao=6.523 calculo=53.692 coleta=19.760
+PROC rank=12 host=atlantica16 linhas=156 distribuicao=7.197 calculo=52.109 coleta=20.674
+PROC rank=13 host=atlantica16 linhas=156 distribuicao=8.177 calculo=47.189 coleta=24.626
+PROC rank=14 host=atlantica16 linhas=156 distribuicao=8.983 calculo=56.210 coleta=14.805
+PROC rank=15 host=atlantica16 linhas=156 distribuicao=9.842 calculo=49.340 coleta=20.832
+PROC rank=16 host=atlantica16 linhas=156 distribuicao=10.733 calculo=51.804 coleta=17.484
+PROC rank=17 host=atlantica16 linhas=156 distribuicao=11.745 calculo=46.081 coleta=22.210
+PROC rank=18 host=atlantica16 linhas=156 distribuicao=12.493 calculo=56.375 coleta=11.174
+PROC rank=19 host=atlantica16 linhas=156 distribuicao=13.710 calculo=57.372 coleta=8.967
+PROC rank=20 host=atlantica16 linhas=156 distribuicao=14.731 calculo=56.891 coleta=8.433
+PROC rank=21 host=atlantica16 linhas=156 distribuicao=15.923 calculo=45.746 coleta=18.403
+PROC rank=22 host=atlantica16 linhas=156 distribuicao=16.878 calculo=59.411 coleta=3.787
+PROC rank=23 host=atlantica16 linhas=156 distribuicao=17.973 calculo=44.759 coleta=17.361
+PROC rank=24 host=atlantica16 linhas=156 distribuicao=19.556 calculo=58.368 coleta=2.175
+PROC rank=25 host=atlantica16 linhas=156 distribuicao=20.840 calculo=54.578 coleta=4.687
+PROC rank=26 host=atlantica16 linhas=156 distribuicao=22.321 calculo=56.700 coleta=1.091
+PROC rank=27 host=atlantica16 linhas=156 distribuicao=23.733 calculo=54.201 coleta=2.183
+PROC rank=28 host=atlantica16 linhas=156 distribuicao=25.390 calculo=38.344 coleta=16.397
+PROC rank=29 host=atlantica16 linhas=156 distribuicao=27.473 calculo=51.507 coleta=1.155
+PROC rank=30 host=atlantica16 linhas=156 distribuicao=28.801 calculo=34.531 coleta=16.816
+PROC rank=31 host=atlantica16 linhas=156 distribuicao=30.211 calculo=49.337 coleta=0.606
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+[atlantica16:596032] MCW rank 8 is not bound (or bound to all available processors)
+[atlantica16:596033] MCW rank 10 is not bound (or bound to all available processors)
+[atlantica16:596048] MCW rank 12 is not bound (or bound to all available processors)
+[atlantica16:596024] MCW rank 0 is not bound (or bound to all available processors)
+[atlantica16:596027] MCW rank 3 is not bound (or bound to all available processors)
+[atlantica16:596128] MCW rank 27 is not bound (or bound to all available processors)
+[atlantica16:596160] MCW rank 30 is not bound (or bound to all available processors)
+[atlantica16:596131] MCW rank 28 is not bound (or bound to all available processors)
+[atlantica16:596140] MCW rank 25 is not bound (or bound to all available processors)
+[atlantica16:596097] MCW rank 20 is not bound (or bound to all available processors)
+[atlantica16:596120] MCW rank 24 is not bound (or bound to all available processors)
+[atlantica16:596145] MCW rank 26 is not bound (or bound to all available processors)
+[atlantica16:596126] MCW rank 22 is not bound (or bound to all available processors)
+[atlantica16:596039] MCW rank 9 is not bound (or bound to all available processors)
+[atlantica16:596061] MCW rank 16 is not bound (or bound to all available processors)
+[atlantica16:596029] MCW rank 6 is not bound (or bound to all available processors)
+[atlantica16:596025] MCW rank 1 is not bound (or bound to all available processors)
+[atlantica16:596028] MCW rank 4 is not bound (or bound to all available processors)
+[atlantica16:596150] MCW rank 29 is not bound (or bound to all available processors)
+[atlantica16:596031] MCW rank 7 is not bound (or bound to all available processors)
+[atlantica16:596118] MCW rank 18 is not bound (or bound to all available processors)
+[atlantica16:596111] MCW rank 19 is not bound (or bound to all available processors)
+[atlantica16:596057] MCW rank 13 is not bound (or bound to all available processors)
+[atlantica16:596162] MCW rank 31 is not bound (or bound to all available processors)
+[atlantica16:596127] MCW rank 21 is not bound (or bound to all available processors)
+[atlantica16:596122] MCW rank 23 is not bound (or bound to all available processors)
+[atlantica16:596040] MCW rank 11 is not bound (or bound to all available processors)
+[atlantica16:596030] MCW rank 5 is not bound (or bound to all available processors)
+[atlantica16:596026] MCW rank 2 is not bound (or bound to all available processors)
+[atlantica16:596078] MCW rank 17 is not bound (or bound to all available processors)
+[atlantica16:596053] MCW rank 14 is not bound (or bound to all available processors)
+[atlantica16:596076] MCW rank 15 is not bound (or bound to all available processors)
+Paralelo: N=5000, processos=32, bcast=linear, host rank 0=atlantica16
+Tempo de geração:       1.196 s
+Tempo de distribuição:  29.503 s
+Tempo de cálculo (r0):  38.430 s
+Tempo de coleta:        4.625 s
+Tempo total:            73.753 s
+PROC rank=0 host=atlantica16 linhas=157 distribuicao=29.503 calculo=38.430 coleta=4.625
+PROC rank=1 host=atlantica16 linhas=157 distribuicao=1.792 calculo=43.003 coleta=24.376
+PROC rank=2 host=atlantica16 linhas=157 distribuicao=2.097 calculo=40.241 coleta=26.824
+PROC rank=3 host=atlantica16 linhas=157 distribuicao=2.267 calculo=37.589 coleta=29.327
+PROC rank=4 host=atlantica16 linhas=157 distribuicao=2.649 calculo=32.193 coleta=34.341
+PROC rank=5 host=atlantica16 linhas=157 distribuicao=3.040 calculo=39.033 coleta=27.116
+PROC rank=6 host=atlantica16 linhas=157 distribuicao=3.593 calculo=51.138 coleta=14.480
+PROC rank=7 host=atlantica16 linhas=157 distribuicao=4.139 calculo=42.176 coleta=22.895
+PROC rank=8 host=atlantica16 linhas=156 distribuicao=4.646 calculo=50.244 coleta=14.337
+PROC rank=9 host=atlantica16 linhas=156 distribuicao=5.246 calculo=56.654 coleta=7.341
+PROC rank=10 host=atlantica16 linhas=156 distribuicao=5.922 calculo=51.347 coleta=11.979
+PROC rank=11 host=atlantica16 linhas=156 distribuicao=6.474 calculo=44.303 coleta=18.478
+PROC rank=12 host=atlantica16 linhas=156 distribuicao=7.303 calculo=55.847 coleta=6.122
+PROC rank=13 host=atlantica16 linhas=156 distribuicao=8.261 calculo=56.177 coleta=4.852
+PROC rank=14 host=atlantica16 linhas=156 distribuicao=9.290 calculo=48.092 coleta=11.913
+PROC rank=15 host=atlantica16 linhas=156 distribuicao=10.115 calculo=56.708 coleta=2.493
+PROC rank=16 host=atlantica16 linhas=156 distribuicao=10.719 calculo=55.348 coleta=3.269
+PROC rank=17 host=atlantica16 linhas=156 distribuicao=11.086 calculo=57.853 coleta=0.414
+PROC rank=18 host=atlantica16 linhas=156 distribuicao=12.137 calculo=57.751 coleta=0.017
+PROC rank=19 host=atlantica16 linhas=156 distribuicao=13.243 calculo=57.229 coleta=0.015
+PROC rank=20 host=atlantica16 linhas=156 distribuicao=14.366 calculo=56.645 coleta=0.019
+PROC rank=21 host=atlantica16 linhas=156 distribuicao=15.671 calculo=48.312 coleta=7.053
+PROC rank=22 host=atlantica16 linhas=156 distribuicao=16.903 calculo=47.044 coleta=7.095
+PROC rank=23 host=atlantica16 linhas=156 distribuicao=18.324 calculo=53.507 coleta=0.013
+PROC rank=24 host=atlantica16 linhas=156 distribuicao=19.786 calculo=52.118 coleta=0.015
+PROC rank=25 host=atlantica16 linhas=156 distribuicao=21.099 calculo=46.580 coleta=4.247
+PROC rank=26 host=atlantica16 linhas=156 distribuicao=22.482 calculo=44.457 coleta=4.992
+PROC rank=27 host=atlantica16 linhas=156 distribuicao=24.098 calculo=44.419 coleta=3.421
+PROC rank=28 host=atlantica16 linhas=156 distribuicao=25.461 calculo=41.279 coleta=5.189
+PROC rank=29 host=atlantica16 linhas=156 distribuicao=26.950 calculo=46.690 coleta=0.012
+PROC rank=30 host=atlantica16 linhas=156 distribuicao=28.831 calculo=44.900 coleta=0.009
+PROC rank=31 host=atlantica16 linhas=156 distribuicao=30.696 calculo=38.085 coleta=4.964
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+[atlantica16:596365] MCW rank 8 is not bound (or bound to all available processors)
+[atlantica16:596366] MCW rank 10 is not bound (or bound to all available processors)
+[atlantica16:596359] MCW rank 1 is not bound (or bound to all available processors)
+[atlantica16:596358] MCW rank 2 is not bound (or bound to all available processors)
+[atlantica16:596392] MCW rank 14 is not bound (or bound to all available processors)
+[atlantica16:596357] MCW rank 0 is not bound (or bound to all available processors)
+[atlantica16:596471] MCW rank 26 is not bound (or bound to all available processors)
+[atlantica16:596441] MCW rank 19 is not bound (or bound to all available processors)
+[atlantica16:596364] MCW rank 7 is not bound (or bound to all available processors)
+[atlantica16:596367] MCW rank 9 is not bound (or bound to all available processors)
+[atlantica16:596381] MCW rank 12 is not bound (or bound to all available processors)
+[atlantica16:596393] MCW rank 13 is not bound (or bound to all available processors)
+[atlantica16:596465] MCW rank 20 is not bound (or bound to all available processors)
+[atlantica16:596362] MCW rank 6 is not bound (or bound to all available processors)
+[atlantica16:596461] MCW rank 23 is not bound (or bound to all available processors)
+[atlantica16:596360] MCW rank 3 is not bound (or bound to all available processors)
+[atlantica16:596450] MCW rank 22 is not bound (or bound to all available processors)
+[atlantica16:596371] MCW rank 11 is not bound (or bound to all available processors)
+[atlantica16:596489] MCW rank 30 is not bound (or bound to all available processors)
+[atlantica16:596363] MCW rank 5 is not bound (or bound to all available processors)
+[atlantica16:596412] MCW rank 16 is not bound (or bound to all available processors)
+[atlantica16:596482] MCW rank 24 is not bound (or bound to all available processors)
+[atlantica16:596478] MCW rank 27 is not bound (or bound to all available processors)
+[atlantica16:596423] MCW rank 18 is not bound (or bound to all available processors)
+[atlantica16:596495] MCW rank 28 is not bound (or bound to all available processors)
+[atlantica16:596448] MCW rank 21 is not bound (or bound to all available processors)
+[atlantica16:596405] MCW rank 15 is not bound (or bound to all available processors)
+[atlantica16:596486] MCW rank 29 is not bound (or bound to all available processors)
+[atlantica16:596493] MCW rank 31 is not bound (or bound to all available processors)
+[atlantica16:596472] MCW rank 25 is not bound (or bound to all available processors)
+[atlantica16:596361] MCW rank 4 is not bound (or bound to all available processors)
+[atlantica16:596418] MCW rank 17 is not bound (or bound to all available processors)
+Paralelo: N=5000, processos=32, bcast=linear, host rank 0=atlantica16
+Tempo de geração:       1.102 s
+Tempo de distribuição:  30.030 s
+Tempo de cálculo (r0):  41.216 s
+Tempo de coleta:        0.383 s
+Tempo total:            72.731 s
+PROC rank=0 host=atlantica16 linhas=157 distribuicao=30.030 calculo=41.216 coleta=0.383
+PROC rank=1 host=atlantica16 linhas=157 distribuicao=1.734 calculo=37.736 coleta=32.926
+PROC rank=2 host=atlantica16 linhas=157 distribuicao=2.080 calculo=38.113 coleta=32.241
+PROC rank=3 host=atlantica16 linhas=157 distribuicao=2.295 calculo=35.767 coleta=34.378
+PROC rank=4 host=atlantica16 linhas=157 distribuicao=2.629 calculo=36.546 coleta=33.285
+PROC rank=5 host=atlantica16 linhas=157 distribuicao=3.139 calculo=39.273 coleta=30.069
+PROC rank=6 host=atlantica16 linhas=157 distribuicao=3.918 calculo=47.593 coleta=20.951
+PROC rank=7 host=atlantica16 linhas=157 distribuicao=4.589 calculo=48.141 coleta=19.749
+PROC rank=8 host=atlantica16 linhas=156 distribuicao=5.285 calculo=46.354 coleta=20.856
+PROC rank=9 host=atlantica16 linhas=156 distribuicao=5.732 calculo=52.496 coleta=14.283
+PROC rank=10 host=atlantica16 linhas=156 distribuicao=6.450 calculo=52.820 coleta=13.247
+PROC rank=11 host=atlantica16 linhas=156 distribuicao=7.306 calculo=50.527 coleta=14.701
+PROC rank=12 host=atlantica16 linhas=156 distribuicao=7.875 calculo=49.117 coleta=15.559
+PROC rank=13 host=atlantica16 linhas=156 distribuicao=8.279 calculo=52.405 coleta=11.873
+PROC rank=14 host=atlantica16 linhas=156 distribuicao=9.054 calculo=53.450 coleta=10.042
+PROC rank=15 host=atlantica16 linhas=156 distribuicao=9.948 calculo=54.014 coleta=8.612
+PROC rank=16 host=atlantica16 linhas=156 distribuicao=11.003 calculo=54.085 coleta=7.491
+PROC rank=17 host=atlantica16 linhas=156 distribuicao=12.144 calculo=49.359 coleta=11.072
+PROC rank=18 host=atlantica16 linhas=156 distribuicao=12.976 calculo=52.854 coleta=6.769
+PROC rank=19 host=atlantica16 linhas=156 distribuicao=13.866 calculo=53.138 coleta=5.610
+PROC rank=20 host=atlantica16 linhas=156 distribuicao=14.637 calculo=50.065 coleta=7.918
+PROC rank=21 host=atlantica16 linhas=156 distribuicao=15.894 calculo=52.429 coleta=4.302
+PROC rank=22 host=atlantica16 linhas=156 distribuicao=17.136 calculo=51.341 coleta=4.150
+PROC rank=23 host=atlantica16 linhas=156 distribuicao=18.587 calculo=48.549 coleta=5.507
+PROC rank=24 host=atlantica16 linhas=156 distribuicao=19.629 calculo=50.503 coleta=2.526
+PROC rank=25 host=atlantica16 linhas=156 distribuicao=20.903 calculo=48.584 coleta=3.185
+PROC rank=26 host=atlantica16 linhas=156 distribuicao=22.223 calculo=49.048 coleta=1.404
+PROC rank=27 host=atlantica16 linhas=156 distribuicao=23.936 calculo=46.986 coleta=1.767
+PROC rank=28 host=atlantica16 linhas=156 distribuicao=25.689 calculo=44.673 coleta=2.345
+PROC rank=29 host=atlantica16 linhas=156 distribuicao=27.576 calculo=43.860 coleta=1.276
+PROC rank=30 host=atlantica16 linhas=156 distribuicao=30.155 calculo=41.956 coleta=0.597
+PROC rank=31 host=atlantica16 linhas=156 distribuicao=31.129 calculo=39.095 coleta=2.507
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+[atlantica16:596693] MCW rank 2 is not bound (or bound to all available processors)
+[atlantica16:596694] MCW rank 3 is not bound (or bound to all available processors)
+[atlantica16:596701] MCW rank 11 is not bound (or bound to all available processors)
+[atlantica16:596698] MCW rank 7 is not bound (or bound to all available processors)
+[atlantica16:596730] MCW rank 15 is not bound (or bound to all available processors)
+[atlantica16:596697] MCW rank 6 is not bound (or bound to all available processors)
+[atlantica16:596723] MCW rank 13 is not bound (or bound to all available processors)
+[atlantica16:596702] MCW rank 10 is not bound (or bound to all available processors)
+[atlantica16:596692] MCW rank 1 is not bound (or bound to all available processors)
+[atlantica16:596777] MCW rank 21 is not bound (or bound to all available processors)
+[atlantica16:596700] MCW rank 9 is not bound (or bound to all available processors)
+[atlantica16:596753] MCW rank 14 is not bound (or bound to all available processors)
+[atlantica16:596691] MCW rank 0 is not bound (or bound to all available processors)
+[atlantica16:596786] MCW rank 25 is not bound (or bound to all available processors)
+[atlantica16:596699] MCW rank 8 is not bound (or bound to all available processors)
+[atlantica16:596794] MCW rank 22 is not bound (or bound to all available processors)
+[atlantica16:596781] MCW rank 24 is not bound (or bound to all available processors)
+[atlantica16:596720] MCW rank 12 is not bound (or bound to all available processors)
+[atlantica16:596733] MCW rank 16 is not bound (or bound to all available processors)
+[atlantica16:596695] MCW rank 4 is not bound (or bound to all available processors)
+[atlantica16:596769] MCW rank 20 is not bound (or bound to all available processors)
+[atlantica16:596810] MCW rank 29 is not bound (or bound to all available processors)
+[atlantica16:596696] MCW rank 5 is not bound (or bound to all available processors)
+[atlantica16:596778] MCW rank 18 is not bound (or bound to all available processors)
+[atlantica16:596796] MCW rank 28 is not bound (or bound to all available processors)
+[atlantica16:596800] MCW rank 27 is not bound (or bound to all available processors)
+[atlantica16:596788] MCW rank 23 is not bound (or bound to all available processors)
+[atlantica16:596813] MCW rank 30 is not bound (or bound to all available processors)
+[atlantica16:596811] MCW rank 31 is not bound (or bound to all available processors)
+[atlantica16:596807] MCW rank 26 is not bound (or bound to all available processors)
+[atlantica16:596760] MCW rank 17 is not bound (or bound to all available processors)
+[atlantica16:596756] MCW rank 19 is not bound (or bound to all available processors)
+Paralelo: N=5000, processos=32, bcast=linear, host rank 0=atlantica16
+Tempo de geração:       1.132 s
+Tempo de distribuição:  28.971 s
+Tempo de cálculo (r0):  37.611 s
+Tempo de coleta:        10.571 s
+Tempo total:            78.285 s
+PROC rank=0 host=atlantica16 linhas=157 distribuicao=28.971 calculo=37.611 coleta=10.571
+PROC rank=1 host=atlantica16 linhas=157 distribuicao=1.752 calculo=46.692 coleta=19.285
+PROC rank=2 host=atlantica16 linhas=157 distribuicao=2.075 calculo=40.991 coleta=24.669
+PROC rank=3 host=atlantica16 linhas=157 distribuicao=2.435 calculo=44.234 coleta=21.073
+PROC rank=4 host=atlantica16 linhas=157 distribuicao=3.134 calculo=49.478 coleta=15.136
+PROC rank=5 host=atlantica16 linhas=157 distribuicao=3.351 calculo=31.558 coleta=32.857
+PROC rank=6 host=atlantica16 linhas=157 distribuicao=3.901 calculo=46.141 coleta=17.700
+PROC rank=7 host=atlantica16 linhas=157 distribuicao=4.568 calculo=56.612 coleta=6.601
+PROC rank=8 host=atlantica16 linhas=156 distribuicao=5.086 calculo=49.595 coleta=13.108
+PROC rank=9 host=atlantica16 linhas=156 distribuicao=5.419 calculo=42.842 coleta=19.545
+PROC rank=10 host=atlantica16 linhas=156 distribuicao=5.982 calculo=55.812 coleta=6.028
+PROC rank=11 host=atlantica16 linhas=156 distribuicao=6.492 calculo=51.440 coleta=9.905
+PROC rank=12 host=atlantica16 linhas=156 distribuicao=7.083 calculo=52.061 coleta=8.706
+PROC rank=13 host=atlantica16 linhas=156 distribuicao=7.909 calculo=59.811 coleta=0.151
+PROC rank=14 host=atlantica16 linhas=156 distribuicao=8.533 calculo=49.075 coleta=10.264
+PROC rank=15 host=atlantica16 linhas=156 distribuicao=9.391 calculo=56.773 coleta=1.734
+PROC rank=16 host=atlantica16 linhas=156 distribuicao=10.391 calculo=55.854 coleta=1.671
+PROC rank=17 host=atlantica16 linhas=156 distribuicao=11.256 calculo=57.985 coleta=0.026
+PROC rank=18 host=atlantica16 linhas=156 distribuicao=12.259 calculo=49.155 coleta=7.860
+PROC rank=19 host=atlantica16 linhas=156 distribuicao=13.216 calculo=49.143 coleta=6.923
+PROC rank=20 host=atlantica16 linhas=156 distribuicao=14.623 calculo=56.359 coleta=0.042
+PROC rank=21 host=atlantica16 linhas=156 distribuicao=16.031 calculo=59.473 coleta=0.019
+PROC rank=22 host=atlantica16 linhas=156 distribuicao=17.053 calculo=46.776 coleta=11.700
+PROC rank=23 host=atlantica16 linhas=156 distribuicao=18.195 calculo=56.486 coleta=0.847
+PROC rank=24 host=atlantica16 linhas=156 distribuicao=19.454 calculo=45.608 coleta=10.487
+PROC rank=25 host=atlantica16 linhas=156 distribuicao=20.599 calculo=53.276 coleta=1.693
+PROC rank=26 host=atlantica16 linhas=156 distribuicao=22.211 calculo=55.454 coleta=0.016
+PROC rank=27 host=atlantica16 linhas=156 distribuicao=23.750 calculo=52.754 coleta=1.198
+PROC rank=28 host=atlantica16 linhas=156 distribuicao=25.493 calculo=52.750 coleta=0.013
+PROC rank=29 host=atlantica16 linhas=156 distribuicao=26.528 calculo=38.698 coleta=13.036
+PROC rank=30 host=atlantica16 linhas=156 distribuicao=28.449 calculo=49.726 coleta=0.098
+PROC rank=31 host=atlantica16 linhas=156 distribuicao=30.100 calculo=47.984 coleta=0.200
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+[atlantica16:597048] MCW rank 12 is not bound (or bound to all available processors)
+[atlantica16:597056] MCW rank 13 is not bound (or bound to all available processors)
+[atlantica16:597028] MCW rank 3 is not bound (or bound to all available processors)
+[atlantica16:597025] MCW rank 0 is not bound (or bound to all available processors)
+[atlantica16:597026] MCW rank 1 is not bound (or bound to all available processors)
+[atlantica16:597088] MCW rank 18 is not bound (or bound to all available processors)
+[atlantica16:597059] MCW rank 14 is not bound (or bound to all available processors)
+[atlantica16:597033] MCW rank 9 is not bound (or bound to all available processors)
+[atlantica16:597030] MCW rank 5 is not bound (or bound to all available processors)
+[atlantica16:597151] MCW rank 31 is not bound (or bound to all available processors)
+[atlantica16:597123] MCW rank 22 is not bound (or bound to all available processors)
+[atlantica16:597144] MCW rank 29 is not bound (or bound to all available processors)
+[atlantica16:597145] MCW rank 26 is not bound (or bound to all available processors)
+[atlantica16:597029] MCW rank 4 is not bound (or bound to all available processors)
+[atlantica16:597140] MCW rank 20 is not bound (or bound to all available processors)
+[atlantica16:597035] MCW rank 10 is not bound (or bound to all available processors)
+[atlantica16:597156] MCW rank 24 is not bound (or bound to all available processors)
+[atlantica16:597027] MCW rank 2 is not bound (or bound to all available processors)
+[atlantica16:597031] MCW rank 6 is not bound (or bound to all available processors)
+[atlantica16:597119] MCW rank 19 is not bound (or bound to all available processors)
+[atlantica16:597044] MCW rank 11 is not bound (or bound to all available processors)
+[atlantica16:597034] MCW rank 8 is not bound (or bound to all available processors)
+[atlantica16:597032] MCW rank 7 is not bound (or bound to all available processors)
+[atlantica16:597077] MCW rank 17 is not bound (or bound to all available processors)
+[atlantica16:597058] MCW rank 15 is not bound (or bound to all available processors)
+[atlantica16:597064] MCW rank 16 is not bound (or bound to all available processors)
+[atlantica16:597149] MCW rank 30 is not bound (or bound to all available processors)
+[atlantica16:597133] MCW rank 25 is not bound (or bound to all available processors)
+[atlantica16:597136] MCW rank 23 is not bound (or bound to all available processors)
+[atlantica16:597160] MCW rank 28 is not bound (or bound to all available processors)
+[atlantica16:597101] MCW rank 21 is not bound (or bound to all available processors)
+[atlantica16:597148] MCW rank 27 is not bound (or bound to all available processors)
+Paralelo: N=5000, processos=32, bcast=linear, host rank 0=atlantica16
+Tempo de geração:       1.038 s
+Tempo de distribuição:  27.233 s
+Tempo de cálculo (r0):  41.738 s
+Tempo de coleta:        5.571 s
+Tempo total:            75.580 s
+PROC rank=0 host=atlantica16 linhas=157 distribuicao=27.233 calculo=41.738 coleta=5.571
+PROC rank=1 host=atlantica16 linhas=157 distribuicao=1.564 calculo=17.502 coleta=50.958
+PROC rank=2 host=atlantica16 linhas=157 distribuicao=1.886 calculo=27.752 coleta=40.391
+PROC rank=3 host=atlantica16 linhas=157 distribuicao=2.258 calculo=51.381 coleta=16.404
+PROC rank=4 host=atlantica16 linhas=157 distribuicao=2.801 calculo=52.385 coleta=14.874
+PROC rank=5 host=atlantica16 linhas=157 distribuicao=3.189 calculo=50.748 coleta=16.138
+PROC rank=6 host=atlantica16 linhas=157 distribuicao=3.508 calculo=26.809 coleta=39.762
+PROC rank=7 host=atlantica16 linhas=157 distribuicao=3.775 calculo=53.959 coleta=12.363
+PROC rank=8 host=atlantica16 linhas=156 distribuicao=4.460 calculo=62.416 coleta=3.234
+PROC rank=9 host=atlantica16 linhas=156 distribuicao=6.192 calculo=47.421 coleta=16.504
+PROC rank=10 host=atlantica16 linhas=156 distribuicao=6.890 calculo=60.610 coleta=2.647
+PROC rank=11 host=atlantica16 linhas=156 distribuicao=7.788 calculo=62.099 coleta=0.257
+PROC rank=12 host=atlantica16 linhas=156 distribuicao=8.727 calculo=58.752 coleta=2.686
+PROC rank=13 host=atlantica16 linhas=156 distribuicao=9.810 calculo=61.146 coleta=0.022
+PROC rank=14 host=atlantica16 linhas=156 distribuicao=10.703 calculo=57.588 coleta=2.706
+PROC rank=15 host=atlantica16 linhas=156 distribuicao=11.746 calculo=59.678 coleta=0.019
+PROC rank=16 host=atlantica16 linhas=156 distribuicao=12.568 calculo=45.947 coleta=12.924
+PROC rank=17 host=atlantica16 linhas=156 distribuicao=13.149 calculo=58.269 coleta=0.049
+PROC rank=18 host=atlantica16 linhas=156 distribuicao=14.011 calculo=41.273 coleta=16.189
+PROC rank=19 host=atlantica16 linhas=156 distribuicao=14.920 calculo=47.999 coleta=8.562
+PROC rank=20 host=atlantica16 linhas=156 distribuicao=15.600 calculo=47.263 coleta=8.624
+PROC rank=21 host=atlantica16 linhas=156 distribuicao=17.043 calculo=48.877 coleta=5.572
+PROC rank=22 host=atlantica16 linhas=156 distribuicao=18.034 calculo=57.048 coleta=0.014
+PROC rank=23 host=atlantica16 linhas=156 distribuicao=19.445 calculo=49.146 coleta=6.504
+PROC rank=24 host=atlantica16 linhas=156 distribuicao=20.240 calculo=53.950 coleta=0.930
+PROC rank=25 host=atlantica16 linhas=156 distribuicao=21.130 calculo=53.590 coleta=0.411
+PROC rank=26 host=atlantica16 linhas=156 distribuicao=21.905 calculo=45.781 coleta=7.437
+PROC rank=27 host=atlantica16 linhas=156 distribuicao=23.181 calculo=44.954 coleta=7.009
+PROC rank=28 host=atlantica16 linhas=156 distribuicao=24.215 calculo=43.175 coleta=7.760
+PROC rank=29 host=atlantica16 linhas=156 distribuicao=25.035 calculo=43.007 coleta=7.112
+PROC rank=30 host=atlantica16 linhas=156 distribuicao=26.578 calculo=48.910 coleta=0.013
+PROC rank=31 host=atlantica16 linhas=156 distribuicao=28.271 calculo=47.297 coleta=0.012
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+[atlantica16:597454] MCW rank 26 is not bound (or bound to all available processors)
+[atlantica16:597361] MCW rank 5 is not bound (or bound to all available processors)
+[atlantica16:597386] MCW rank 13 is not bound (or bound to all available processors)
+[atlantica16:597465] MCW rank 30 is not bound (or bound to all available processors)
+[atlantica16:597357] MCW rank 1 is not bound (or bound to all available processors)
+[atlantica16:597449] MCW rank 20 is not bound (or bound to all available processors)
+[atlantica16:597461] MCW rank 25 is not bound (or bound to all available processors)
+[atlantica16:597358] MCW rank 2 is not bound (or bound to all available processors)
+[atlantica16:597399] MCW rank 16 is not bound (or bound to all available processors)
+[atlantica16:597364] MCW rank 7 is not bound (or bound to all available processors)
+[atlantica16:597366] MCW rank 10 is not bound (or bound to all available processors)
+[atlantica16:597362] MCW rank 6 is not bound (or bound to all available processors)
+[atlantica16:597375] MCW rank 12 is not bound (or bound to all available processors)
+[atlantica16:597453] MCW rank 21 is not bound (or bound to all available processors)
+[atlantica16:597365] MCW rank 9 is not bound (or bound to all available processors)
+[atlantica16:597458] MCW rank 24 is not bound (or bound to all available processors)
+[atlantica16:597480] MCW rank 23 is not bound (or bound to all available processors)
+[atlantica16:597436] MCW rank 15 is not bound (or bound to all available processors)
+[atlantica16:597412] MCW rank 17 is not bound (or bound to all available processors)
+[atlantica16:597394] MCW rank 14 is not bound (or bound to all available processors)
+[atlantica16:597460] MCW rank 19 is not bound (or bound to all available processors)
+[atlantica16:597505] MCW rank 28 is not bound (or bound to all available processors)
+[atlantica16:597356] MCW rank 0 is not bound (or bound to all available processors)
+[atlantica16:597515] MCW rank 29 is not bound (or bound to all available processors)
+[atlantica16:597363] MCW rank 8 is not bound (or bound to all available processors)
+[atlantica16:597382] MCW rank 11 is not bound (or bound to all available processors)
+[atlantica16:597439] MCW rank 22 is not bound (or bound to all available processors)
+[atlantica16:597402] MCW rank 18 is not bound (or bound to all available processors)
+[atlantica16:597536] MCW rank 31 is not bound (or bound to all available processors)
+[atlantica16:597360] MCW rank 4 is not bound (or bound to all available processors)
+[atlantica16:597359] MCW rank 3 is not bound (or bound to all available processors)
+[atlantica16:597525] MCW rank 27 is not bound (or bound to all available processors)
+Paralelo: N=5000, processos=32, bcast=linear, host rank 0=atlantica16
+Tempo de geração:       1.380 s
+Tempo de distribuição:  30.850 s
+Tempo de cálculo (r0):  42.202 s
+Tempo de coleta:        0.637 s
+Tempo total:            75.069 s
+PROC rank=0 host=atlantica16 linhas=157 distribuicao=30.850 calculo=42.202 coleta=0.637
+PROC rank=1 host=atlantica16 linhas=157 distribuicao=1.979 calculo=36.782 coleta=35.703
+PROC rank=2 host=atlantica16 linhas=157 distribuicao=2.401 calculo=37.336 coleta=34.742
+PROC rank=3 host=atlantica16 linhas=157 distribuicao=2.817 calculo=39.419 coleta=32.253
+PROC rank=4 host=atlantica16 linhas=157 distribuicao=3.174 calculo=44.684 coleta=26.646
+PROC rank=5 host=atlantica16 linhas=157 distribuicao=3.382 calculo=47.943 coleta=23.183
+PROC rank=6 host=atlantica16 linhas=157 distribuicao=3.752 calculo=46.155 coleta=24.612
+PROC rank=7 host=atlantica16 linhas=157 distribuicao=4.367 calculo=42.851 coleta=27.326
+PROC rank=8 host=atlantica16 linhas=156 distribuicao=4.826 calculo=47.730 coleta=22.003
+PROC rank=9 host=atlantica16 linhas=156 distribuicao=5.456 calculo=49.247 coleta=19.853
+PROC rank=10 host=atlantica16 linhas=156 distribuicao=6.255 calculo=41.162 coleta=27.161
+PROC rank=11 host=atlantica16 linhas=156 distribuicao=6.924 calculo=50.615 coleta=17.036
+PROC rank=12 host=atlantica16 linhas=156 distribuicao=7.657 calculo=51.305 coleta=15.630
+PROC rank=13 host=atlantica16 linhas=156 distribuicao=8.615 calculo=52.274 coleta=13.705
+PROC rank=14 host=atlantica16 linhas=156 distribuicao=9.706 calculo=50.544 coleta=14.370
+PROC rank=15 host=atlantica16 linhas=156 distribuicao=10.861 calculo=52.132 coleta=11.633
+PROC rank=16 host=atlantica16 linhas=156 distribuicao=11.649 calculo=51.020 coleta=11.964
+PROC rank=17 host=atlantica16 linhas=156 distribuicao=12.820 calculo=49.241 coleta=12.569
+PROC rank=18 host=atlantica16 linhas=156 distribuicao=14.182 calculo=52.430 coleta=8.041
+PROC rank=19 host=atlantica16 linhas=156 distribuicao=14.942 calculo=50.184 coleta=9.544
+PROC rank=20 host=atlantica16 linhas=156 distribuicao=16.354 calculo=50.385 coleta=7.937
+PROC rank=21 host=atlantica16 linhas=156 distribuicao=17.504 calculo=44.679 coleta=12.501
+PROC rank=22 host=atlantica16 linhas=156 distribuicao=18.918 calculo=48.847 coleta=6.934
+PROC rank=23 host=atlantica16 linhas=156 distribuicao=20.065 calculo=47.886 coleta=6.774
+PROC rank=24 host=atlantica16 linhas=156 distribuicao=21.146 calculo=51.249 coleta=2.336
+PROC rank=25 host=atlantica16 linhas=156 distribuicao=23.022 calculo=50.384 coleta=1.323
+PROC rank=26 host=atlantica16 linhas=156 distribuicao=24.453 calculo=43.432 coleta=6.867
+PROC rank=27 host=atlantica16 linhas=156 distribuicao=26.076 calculo=46.563 coleta=2.114
+PROC rank=28 host=atlantica16 linhas=156 distribuicao=27.753 calculo=46.785 coleta=0.228
+PROC rank=29 host=atlantica16 linhas=156 distribuicao=29.493 calculo=39.342 coleta=5.936
+PROC rank=30 host=atlantica16 linhas=156 distribuicao=30.928 calculo=43.109 coleta=0.748
+PROC rank=31 host=atlantica16 linhas=156 distribuicao=32.246 calculo=42.830 coleta=0.005
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+[atlantica16:597708] MCW rank 11 is not bound (or bound to all available processors)
+[atlantica16:597762] MCW rank 14 is not bound (or bound to all available processors)
+[atlantica16:597698] MCW rank 7 is not bound (or bound to all available processors)
+[atlantica16:597805] MCW rank 23 is not bound (or bound to all available processors)
+[atlantica16:597695] MCW rank 2 is not bound (or bound to all available processors)
+[atlantica16:597779] MCW rank 17 is not bound (or bound to all available processors)
+[atlantica16:597699] MCW rank 6 is not bound (or bound to all available processors)
+[atlantica16:597694] MCW rank 3 is not bound (or bound to all available processors)
+[atlantica16:597696] MCW rank 4 is not bound (or bound to all available processors)
+[atlantica16:597840] MCW rank 25 is not bound (or bound to all available processors)
+[atlantica16:597850] MCW rank 29 is not bound (or bound to all available processors)
+[atlantica16:597786] MCW rank 18 is not bound (or bound to all available processors)
+[atlantica16:597846] MCW rank 26 is not bound (or bound to all available processors)
+[atlantica16:597771] MCW rank 16 is not bound (or bound to all available processors)
+[atlantica16:597697] MCW rank 5 is not bound (or bound to all available processors)
+[atlantica16:597743] MCW rank 15 is not bound (or bound to all available processors)
+[atlantica16:597835] MCW rank 27 is not bound (or bound to all available processors)
+[atlantica16:597693] MCW rank 1 is not bound (or bound to all available processors)
+[atlantica16:597849] MCW rank 31 is not bound (or bound to all available processors)
+[atlantica16:597848] MCW rank 28 is not bound (or bound to all available processors)
+[atlantica16:597814] MCW rank 20 is not bound (or bound to all available processors)
+[atlantica16:597829] MCW rank 24 is not bound (or bound to all available processors)
+[atlantica16:597720] MCW rank 10 is not bound (or bound to all available processors)
+[atlantica16:597853] MCW rank 30 is not bound (or bound to all available processors)
+[atlantica16:597801] MCW rank 22 is not bound (or bound to all available processors)
+[atlantica16:597701] MCW rank 9 is not bound (or bound to all available processors)
+[atlantica16:597692] MCW rank 0 is not bound (or bound to all available processors)
+[atlantica16:597731] MCW rank 13 is not bound (or bound to all available processors)
+[atlantica16:597700] MCW rank 8 is not bound (or bound to all available processors)
+[atlantica16:597724] MCW rank 12 is not bound (or bound to all available processors)
+[atlantica16:597781] MCW rank 19 is not bound (or bound to all available processors)
+[atlantica16:597797] MCW rank 21 is not bound (or bound to all available processors)
+Paralelo: N=5000, processos=32, bcast=linear, host rank 0=atlantica16
+Tempo de geração:       1.259 s
+Tempo de distribuição:  25.844 s
+Tempo de cálculo (r0):  48.152 s
+Tempo de coleta:        0.288 s
+Tempo total:            75.543 s
+PROC rank=0 host=atlantica16 linhas=157 distribuicao=25.844 calculo=48.152 coleta=0.288
+PROC rank=1 host=atlantica16 linhas=157 distribuicao=1.812 calculo=44.066 coleta=29.403
+PROC rank=2 host=atlantica16 linhas=157 distribuicao=2.126 calculo=50.277 coleta=22.889
+PROC rank=3 host=atlantica16 linhas=157 distribuicao=2.453 calculo=24.672 coleta=48.171
+PROC rank=4 host=atlantica16 linhas=157 distribuicao=2.806 calculo=53.352 coleta=19.149
+PROC rank=5 host=atlantica16 linhas=157 distribuicao=3.380 calculo=55.090 coleta=16.853
+PROC rank=6 host=atlantica16 linhas=157 distribuicao=3.887 calculo=48.330 coleta=23.110
+PROC rank=7 host=atlantica16 linhas=157 distribuicao=4.621 calculo=57.485 coleta=13.238
+PROC rank=8 host=atlantica16 linhas=156 distribuicao=5.236 calculo=50.558 coleta=19.558
+PROC rank=9 host=atlantica16 linhas=156 distribuicao=6.026 calculo=53.677 coleta=15.657
+PROC rank=10 host=atlantica16 linhas=156 distribuicao=6.593 calculo=47.411 coleta=21.361
+PROC rank=11 host=atlantica16 linhas=156 distribuicao=7.424 calculo=55.616 coleta=12.318
+PROC rank=12 host=atlantica16 linhas=156 distribuicao=8.041 calculo=52.519 coleta=14.820
+PROC rank=13 host=atlantica16 linhas=156 distribuicao=8.686 calculo=53.735 coleta=12.967
+PROC rank=14 host=atlantica16 linhas=156 distribuicao=9.433 calculo=54.312 coleta=11.646
+PROC rank=15 host=atlantica16 linhas=156 distribuicao=10.173 calculo=55.502 coleta=9.730
+PROC rank=16 host=atlantica16 linhas=156 distribuicao=10.973 calculo=54.276 coleta=10.165
+PROC rank=17 host=atlantica16 linhas=156 distribuicao=11.786 calculo=54.577 coleta=9.059
+PROC rank=18 host=atlantica16 linhas=156 distribuicao=12.704 calculo=53.398 coleta=9.301
+PROC rank=19 host=atlantica16 linhas=156 distribuicao=13.381 calculo=52.960 coleta=9.089
+PROC rank=20 host=atlantica16 linhas=156 distribuicao=14.706 calculo=52.920 coleta=7.812
+PROC rank=21 host=atlantica16 linhas=156 distribuicao=15.534 calculo=54.860 coleta=5.068
+PROC rank=22 host=atlantica16 linhas=156 distribuicao=16.963 calculo=52.341 coleta=6.161
+PROC rank=23 host=atlantica16 linhas=156 distribuicao=17.816 calculo=53.657 coleta=4.007
+PROC rank=24 host=atlantica16 linhas=156 distribuicao=18.255 calculo=52.732 coleta=4.499
+PROC rank=25 host=atlantica16 linhas=156 distribuicao=19.829 calculo=54.170 coleta=1.496
+PROC rank=26 host=atlantica16 linhas=156 distribuicao=21.068 calculo=51.332 coleta=3.100
+PROC rank=27 host=atlantica16 linhas=156 distribuicao=22.005 calculo=49.941 coleta=3.556
+PROC rank=28 host=atlantica16 linhas=156 distribuicao=23.743 calculo=49.408 coleta=2.363
+PROC rank=29 host=atlantica16 linhas=156 distribuicao=24.720 calculo=47.709 coleta=3.091
+PROC rank=30 host=atlantica16 linhas=156 distribuicao=25.996 calculo=43.996 coleta=5.529
+PROC rank=31 host=atlantica16 linhas=156 distribuicao=27.105 calculo=44.438 coleta=3.998
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+[atlantica16:598027] MCW rank 3 is not bound (or bound to all available processors)
+[atlantica16:598067] MCW rank 14 is not bound (or bound to all available processors)
+[atlantica16:598033] MCW rank 8 is not bound (or bound to all available processors)
+[atlantica16:598025] MCW rank 0 is not bound (or bound to all available processors)
+[atlantica16:598030] MCW rank 5 is not bound (or bound to all available processors)
+[atlantica16:598026] MCW rank 1 is not bound (or bound to all available processors)
+[atlantica16:598110] MCW rank 16 is not bound (or bound to all available processors)
+[atlantica16:598028] MCW rank 2 is not bound (or bound to all available processors)
+[atlantica16:598145] MCW rank 27 is not bound (or bound to all available processors)
+[atlantica16:598050] MCW rank 13 is not bound (or bound to all available processors)
+[atlantica16:598147] MCW rank 26 is not bound (or bound to all available processors)
+[atlantica16:598137] MCW rank 22 is not bound (or bound to all available processors)
+[atlantica16:598152] MCW rank 31 is not bound (or bound to all available processors)
+[atlantica16:598031] MCW rank 6 is not bound (or bound to all available processors)
+[atlantica16:598126] MCW rank 25 is not bound (or bound to all available processors)
+[atlantica16:598153] MCW rank 28 is not bound (or bound to all available processors)
+[atlantica16:598035] MCW rank 10 is not bound (or bound to all available processors)
+[atlantica16:598159] MCW rank 30 is not bound (or bound to all available processors)
+[atlantica16:598124] MCW rank 23 is not bound (or bound to all available processors)
+[atlantica16:598116] MCW rank 21 is not bound (or bound to all available processors)
+[atlantica16:598144] MCW rank 24 is not bound (or bound to all available processors)
+[atlantica16:598070] MCW rank 15 is not bound (or bound to all available processors)
+[atlantica16:598034] MCW rank 9 is not bound (or bound to all available processors)
+[atlantica16:598122] MCW rank 20 is not bound (or bound to all available processors)
+[atlantica16:598042] MCW rank 11 is not bound (or bound to all available processors)
+[atlantica16:598097] MCW rank 19 is not bound (or bound to all available processors)
+[atlantica16:598032] MCW rank 7 is not bound (or bound to all available processors)
+[atlantica16:598062] MCW rank 12 is not bound (or bound to all available processors)
+[atlantica16:598118] MCW rank 18 is not bound (or bound to all available processors)
+[atlantica16:598079] MCW rank 17 is not bound (or bound to all available processors)
+[atlantica16:598141] MCW rank 29 is not bound (or bound to all available processors)
+[atlantica16:598029] MCW rank 4 is not bound (or bound to all available processors)
+Paralelo: N=5000, processos=32, bcast=linear, host rank 0=atlantica16
+Tempo de geração:       1.036 s
+Tempo de distribuição:  29.347 s
+Tempo de cálculo (r0):  45.599 s
+Tempo de coleta:        0.421 s
+Tempo total:            76.404 s
+PROC rank=0 host=atlantica16 linhas=157 distribuicao=29.347 calculo=45.599 coleta=0.421
+PROC rank=1 host=atlantica16 linhas=157 distribuicao=1.499 calculo=47.991 coleta=26.520
+PROC rank=2 host=atlantica16 linhas=157 distribuicao=1.813 calculo=24.984 coleta=49.229
+PROC rank=3 host=atlantica16 linhas=157 distribuicao=2.180 calculo=36.758 coleta=37.103
+PROC rank=4 host=atlantica16 linhas=157 distribuicao=2.491 calculo=46.997 coleta=26.567
+PROC rank=5 host=atlantica16 linhas=157 distribuicao=2.979 calculo=46.483 coleta=26.614
+PROC rank=6 host=atlantica16 linhas=157 distribuicao=3.250 calculo=33.621 coleta=39.210
+PROC rank=7 host=atlantica16 linhas=157 distribuicao=3.868 calculo=45.760 coleta=26.468
+PROC rank=8 host=atlantica16 linhas=156 distribuicao=4.496 calculo=35.194 coleta=36.411
+PROC rank=9 host=atlantica16 linhas=156 distribuicao=5.371 calculo=48.292 coleta=22.455
+PROC rank=10 host=atlantica16 linhas=156 distribuicao=6.525 calculo=50.266 coleta=19.348
+PROC rank=11 host=atlantica16 linhas=156 distribuicao=7.195 calculo=43.479 coleta=25.480
+PROC rank=12 host=atlantica16 linhas=156 distribuicao=7.983 calculo=53.015 coleta=15.186
+PROC rank=13 host=atlantica16 linhas=156 distribuicao=8.725 calculo=45.780 coleta=21.694
+PROC rank=14 host=atlantica16 linhas=156 distribuicao=9.488 calculo=47.441 coleta=19.282
+PROC rank=15 host=atlantica16 linhas=156 distribuicao=10.444 calculo=52.143 coleta=13.652
+PROC rank=16 host=atlantica16 linhas=156 distribuicao=11.192 calculo=53.270 coleta=11.790
+PROC rank=17 host=atlantica16 linhas=156 distribuicao=12.059 calculo=52.474 coleta=11.735
+PROC rank=18 host=atlantica16 linhas=156 distribuicao=13.355 calculo=48.617 coleta=14.318
+PROC rank=19 host=atlantica16 linhas=156 distribuicao=14.726 calculo=48.128 coleta=13.451
+PROC rank=20 host=atlantica16 linhas=156 distribuicao=15.871 calculo=53.232 coleta=7.208
+PROC rank=21 host=atlantica16 linhas=156 distribuicao=17.371 calculo=47.068 coleta=11.890
+PROC rank=22 host=atlantica16 linhas=156 distribuicao=18.504 calculo=56.321 coleta=1.511
+PROC rank=23 host=atlantica16 linhas=156 distribuicao=19.694 calculo=51.664 coleta=4.987
+PROC rank=24 host=atlantica16 linhas=156 distribuicao=21.005 calculo=51.282 coleta=4.064
+PROC rank=25 host=atlantica16 linhas=156 distribuicao=22.301 calculo=50.359 coleta=3.698
+PROC rank=26 host=atlantica16 linhas=156 distribuicao=24.006 calculo=50.947 coleta=1.404
+PROC rank=27 host=atlantica16 linhas=156 distribuicao=25.111 calculo=50.466 coleta=0.794
+PROC rank=28 host=atlantica16 linhas=156 distribuicao=26.404 calculo=40.985 coleta=8.983
+PROC rank=29 host=atlantica16 linhas=156 distribuicao=27.600 calculo=46.744 coleta=2.051
+PROC rank=30 host=atlantica16 linhas=156 distribuicao=29.389 calculo=47.001 coleta=0.010
+PROC rank=31 host=atlantica16 linhas=156 distribuicao=30.392 calculo=36.791 coleta=9.229
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+[atlantica16:598361] MCW rank 5 is not bound (or bound to all available processors)
+[atlantica16:598365] MCW rank 9 is not bound (or bound to all available processors)
+[atlantica16:598363] MCW rank 8 is not bound (or bound to all available processors)
+[atlantica16:598359] MCW rank 4 is not bound (or bound to all available processors)
+[atlantica16:598387] MCW rank 11 is not bound (or bound to all available processors)
+[atlantica16:598429] MCW rank 18 is not bound (or bound to all available processors)
+[atlantica16:598377] MCW rank 12 is not bound (or bound to all available processors)
+[atlantica16:598381] MCW rank 14 is not bound (or bound to all available processors)
+[atlantica16:598358] MCW rank 3 is not bound (or bound to all available processors)
+[atlantica16:598410] MCW rank 20 is not bound (or bound to all available processors)
+[atlantica16:598355] MCW rank 0 is not bound (or bound to all available processors)
+[atlantica16:598356] MCW rank 1 is not bound (or bound to all available processors)
+[atlantica16:598490] MCW rank 29 is not bound (or bound to all available processors)
+[atlantica16:598441] MCW rank 19 is not bound (or bound to all available processors)
+[atlantica16:598398] MCW rank 16 is not bound (or bound to all available processors)
+[atlantica16:598483] MCW rank 25 is not bound (or bound to all available processors)
+[atlantica16:598360] MCW rank 6 is not bound (or bound to all available processors)
+[atlantica16:598362] MCW rank 7 is not bound (or bound to all available processors)
+[atlantica16:598389] MCW rank 13 is not bound (or bound to all available processors)
+[atlantica16:598420] MCW rank 15 is not bound (or bound to all available processors)
+[atlantica16:598463] MCW rank 22 is not bound (or bound to all available processors)
+[atlantica16:598474] MCW rank 28 is not bound (or bound to all available processors)
+[atlantica16:598486] MCW rank 23 is not bound (or bound to all available processors)
+[atlantica16:598364] MCW rank 10 is not bound (or bound to all available processors)
+[atlantica16:598448] MCW rank 21 is not bound (or bound to all available processors)
+[atlantica16:598498] MCW rank 27 is not bound (or bound to all available processors)
+[atlantica16:598450] MCW rank 24 is not bound (or bound to all available processors)
+[atlantica16:598357] MCW rank 2 is not bound (or bound to all available processors)
+[atlantica16:598506] MCW rank 30 is not bound (or bound to all available processors)
+[atlantica16:598502] MCW rank 31 is not bound (or bound to all available processors)
+[atlantica16:598406] MCW rank 17 is not bound (or bound to all available processors)
+[atlantica16:598485] MCW rank 26 is not bound (or bound to all available processors)
+Paralelo: N=5000, processos=32, bcast=linear, host rank 0=atlantica16
+Tempo de geração:       1.149 s
+Tempo de distribuição:  30.856 s
+Tempo de cálculo (r0):  39.656 s
+Tempo de coleta:        0.581 s
+Tempo total:            72.242 s
+PROC rank=0 host=atlantica16 linhas=157 distribuicao=30.856 calculo=39.656 coleta=0.581
+PROC rank=1 host=atlantica16 linhas=157 distribuicao=1.669 calculo=37.406 coleta=32.602
+PROC rank=2 host=atlantica16 linhas=157 distribuicao=2.007 calculo=34.445 coleta=35.244
+PROC rank=3 host=atlantica16 linhas=157 distribuicao=2.409 calculo=43.128 coleta=26.178
+PROC rank=4 host=atlantica16 linhas=157 distribuicao=2.752 calculo=47.113 coleta=21.880
+PROC rank=5 host=atlantica16 linhas=157 distribuicao=3.318 calculo=46.104 coleta=22.314
+PROC rank=6 host=atlantica16 linhas=157 distribuicao=3.704 calculo=48.043 coleta=20.003
+PROC rank=7 host=atlantica16 linhas=157 distribuicao=4.104 calculo=45.619 coleta=22.042
+PROC rank=8 host=atlantica16 linhas=156 distribuicao=4.663 calculo=45.806 coleta=21.302
+PROC rank=9 host=atlantica16 linhas=156 distribuicao=5.397 calculo=52.186 coleta=14.205
+PROC rank=10 host=atlantica16 linhas=156 distribuicao=6.084 calculo=48.343 coleta=17.374
+PROC rank=11 host=atlantica16 linhas=156 distribuicao=6.586 calculo=49.800 coleta=15.433
+PROC rank=12 host=atlantica16 linhas=156 distribuicao=7.462 calculo=47.526 coleta=16.847
+PROC rank=13 host=atlantica16 linhas=156 distribuicao=8.399 calculo=56.120 coleta=7.323
+PROC rank=14 host=atlantica16 linhas=156 distribuicao=9.113 calculo=55.786 coleta=6.949
+PROC rank=15 host=atlantica16 linhas=156 distribuicao=9.780 calculo=55.316 coleta=6.766
+PROC rank=16 host=atlantica16 linhas=156 distribuicao=10.826 calculo=48.440 coleta=12.614
+PROC rank=17 host=atlantica16 linhas=156 distribuicao=11.539 calculo=54.128 coleta=6.218
+PROC rank=18 host=atlantica16 linhas=156 distribuicao=12.573 calculo=54.735 coleta=4.584
+PROC rank=19 host=atlantica16 linhas=156 distribuicao=13.553 calculo=53.690 coleta=4.655
+PROC rank=20 host=atlantica16 linhas=156 distribuicao=14.704 calculo=54.536 coleta=2.665
+PROC rank=21 host=atlantica16 linhas=156 distribuicao=15.953 calculo=51.669 coleta=4.289
+PROC rank=22 host=atlantica16 linhas=156 distribuicao=17.507 calculo=51.058 coleta=3.352
+PROC rank=23 host=atlantica16 linhas=156 distribuicao=18.594 calculo=47.696 coleta=5.638
+PROC rank=24 host=atlantica16 linhas=156 distribuicao=20.782 calculo=49.553 coleta=1.600
+PROC rank=25 host=atlantica16 linhas=156 distribuicao=22.341 calculo=45.789 coleta=3.818
+PROC rank=26 host=atlantica16 linhas=156 distribuicao=23.925 calculo=46.798 coleta=1.237
+PROC rank=27 host=atlantica16 linhas=156 distribuicao=25.562 calculo=44.650 coleta=1.760
+PROC rank=28 host=atlantica16 linhas=156 distribuicao=27.289 calculo=43.732 coleta=0.963
+PROC rank=29 host=atlantica16 linhas=156 distribuicao=28.942 calculo=43.271 coleta=0.005
+PROC rank=30 host=atlantica16 linhas=156 distribuicao=30.448 calculo=40.062 coleta=1.723
+PROC rank=31 host=atlantica16 linhas=156 distribuicao=32.009 calculo=39.858 coleta=0.375
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Sun Nov 29 01:11:29 -03 2026
